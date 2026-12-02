@@ -10,12 +10,15 @@ The site structure is intentionally flat and straightforward:
 
 ```text
 mas-at-birmingham.github.io/
-├── _config.yml        # Site metadata, Jekyll theme, and header navigation
+├── _config.yml        # Site metadata, footer details, theme, and header navigation
 ├── Gemfile            # Local Ruby dependencies matching GitHub Pages
 ├── index.md           # Homepage (/)
 ├── members.md         # Member profiles & research interests (/members)
 ├── schedule.md        # Session schedule (/schedule)
 ├── funding.md         # Funding calls and joint proposals (/funding)
+├── sessions/          # One page per session that needs details or a write-up
+├── assets/main.scss   # Small style tweaks on top of the Minima theme
+├── assets/slides/     # Slide PDFs from past talks
 └── README.md          # Repository documentation & local setup guide
 ```
 
@@ -32,17 +35,24 @@ The easiest way is to fill in the [MAS@B sign-up form](https://forms.cloud.micro
 ```markdown
 ### Your Name
 * **Focus Areas:** Cooperative MARL, Swarm Robotics, Game Theory
-* **Contact:** `username@bham.ac.uk`
+* **Contact:** [username@bham.ac.uk](mailto:username@bham.ac.uk)
 * [Website](https://your-website.com)
 ```
 No titles (Dr., Prof.) or job titles are needed: the section says it. If you hold another position, add `* **Also:**` (e.g. Senior Research Engineer). Organisers have `{: .organiser}` on the line under their name, which adds a small "organiser" tag.
 
 3. Submit a **Pull Request**.
 
-### Adding a Talk to `schedule.md`
+### Adding a Session to `schedule.md`
 
-1. Add a row to the **Upcoming Sessions** table in `schedule.md` with the date, time, talk title, speaker and location.
+1. Add a row to the **Upcoming Sessions** table in `schedule.md` with the date, session title, speakers and location. (All sessions start at 11:00, so there's no time column.)
 2. Submit a **Pull Request**.
+
+After a session, move its row to the **Past Sessions** table.
+
+### Adding Slides or a Write-up
+
+* **Slides:** add the PDF to `assets/slides/`, named `YYYY-MM-DD-surname.pdf` (e.g. `2026-11-19-wentzel.pdf`). Then link it in the session's **Materials** cell: `[Slides](assets/slides/2026-11-19-wentzel.pdf)`.
+* **Session page or write-up:** copy `sessions/2026-12-03-panel.md`, name it `YYYY-MM-DD-short-name.md`, and link it from the session title in the table. Fill in **What We Discussed** after the session.
 
 ## 🛠️ Running the Site Locally
 

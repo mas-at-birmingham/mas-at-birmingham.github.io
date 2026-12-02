@@ -3,24 +3,22 @@ layout: page
 title: Schedule
 ---
 
-Sessions are open to everyone. No multi-agent background needed. Join in person or on Teams.
+Sessions are open to everyone, and no multi-agent background is needed. All sessions start at 11:00 (UK time). Join in person or on Teams.
 
 ## Upcoming Sessions
 
-| Date | Time | Talk | Speaker | Location |
-| :--- | :--- | :--- | :--- | :--- |
-| **Thu 19 Nov 2026** | 11:00 GMT | Multi-Agent Systems in the Web of Things: Belief–Desire–Intention (BDI) frameworks in building automations | Freya Wentzel | LG23 / Teams |
-| **Thu 19 Nov 2026** | 11:00 GMT | Simulating Submarine Crews as a Multi-Agent System in a Tactical Picture Compilation Task (LLM agents) | Prasad Kachare | LG23 / Teams |
-| **Thu 3 Dec 2026** | 11:00 GMT | Panel discussion _(tentative)_ | TBC | TBC |
-| **Thu 28 Jan 2027** | 11:00 GMT | Workshop _(tentative)_ | TBC | TBC |
-| **Thu 11 Feb 2027** | 11:00 GMT | Internal talks _(tentative)_ | TBC | TBC |
-| **Thu 25 Feb 2027** | 11:00 GMT | Grants & incubation _(tentative)_ | TBC | TBC |
-| **Thu 11 Mar 2027** | 11:00 GMT | Invited speakers _(tentative)_ | TBC | TBC |
-| **Thu 25 Mar 2027** | 11:00 GMT | Tutorial _(tentative)_ | TBC | TBC |
+| Date | Session | Speakers | Location |
+| :--- | :--- | :--- | :--- |
+| **Thu 3 Dec 2026** | [Panel discussion: multi-agent systems across the School](/sessions/2026-12-03-panel) | Abhirup Ghosh, Leonardo Stella, Sadegh Soudjani | TBC |
+| **Thu 28 Jan 2027** | Workshop _(tentative)_ | TBC | TBC |
+| **Thu 11 Feb 2027** | Internal talks _(tentative)_ | TBC | TBC |
+| **Thu 25 Feb 2027** | Grants & incubation _(tentative)_ | TBC | TBC |
+| **Thu 11 Mar 2027** | Invited speakers _(tentative)_ | TBC | TBC |
+| **Thu 25 Mar 2027** | Tutorial _(tentative)_ | TBC | TBC |
 
 We meet roughly every other Thursday during term, with no sessions outside term time. Tentative sessions are drafts and may change. We'd love your input.
 
-Want to give a talk? Tick the box on the [sign-up form](https://forms.cloud.microsoft/e/wggZN2L0xD) or email `axa1943@student.bham.ac.uk`.
+Want to give a talk? Tick the box on the [sign-up form](https://forms.cloud.microsoft/e/wggZN2L0xD) or email [axa1943@student.bham.ac.uk](mailto:axa1943@student.bham.ac.uk).
 
 ## What We're Aiming For
 
@@ -37,9 +35,18 @@ We want a balance: each session should either **spark ideas** or **help you buil
 
 We may also write up some discussions as short blog posts.
 
-> What would you find most valuable? Tell us at a session or email `axa1943@student.bham.ac.uk`.
+> What would you find most valuable? Tell us at a session or email [axa1943@student.bham.ac.uk](mailto:axa1943@student.bham.ac.uk).
 
 ## Tutorial Ideas
 Hands-on tutorials led by PhD students and researchers. Volunteers wanted for topics such as:
 * Intro to Multi-Agent Pathfinding (MAPF)
 * Formally Verifying Agent Protocols
+
+## Past Sessions
+
+Slides and write-ups are linked where available.
+
+| Date | Session | Speaker | Materials |
+| :--- | :--- | :--- | :--- |
+| **Thu 19 Nov 2026** | Multi-Agent Systems in the Web of Things: Belief–Desire–Intention (BDI) frameworks in building automations | Freya Wentzel | – |
+| **Thu 19 Nov 2026** | Simulating Submarine Crews as a Multi-Agent System in a Tactical Picture Compilation Task (LLM agents) | Prasad Kachare | – |

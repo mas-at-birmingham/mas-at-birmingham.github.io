@@ -1,35 +1,27 @@
 ---
 layout: home
-title: Multi-Agent Systems @ Birmingham (MAS@B)
+title: Multi-Agent Systems @ Birmingham
 ---
 
-Welcome to **MAS@B**! We are an interdisciplinary interest group spanning research themes across the School of Computer Science at the University of Birmingham.
+**MAS@B** is an interest group for anyone at the University of Birmingham working with agents, whether they're RL learners, robot swarms, IoT devices or LLMs. We bring together PhD students, postdocs and faculty from across the School of Computer Science. You don't need a multi-agent background to join.
 
-At MAS@B, agents can be anything from RL learners and robot swarms to IoT devices and LLMs. Everyone's welcome: you don't need any multi-agent background, and if you work with agents of any kind, you'll fit right in.
+**Next session:** Thursday 3 December 2026, 11:00: a [panel discussion](/sessions/2026-12-03-panel) with Abhirup Ghosh, Leonardo Stella and Sadegh Soudjani. [See the full schedule](/schedule).
 
-**Next session:** Thursday 19 November 2026, 11:00, LG23 (or on Teams). [See the schedule](/schedule).
-
-Multi-Agent Systems (MAS) is fundamentally cross-cutting. We bring together researchers, faculty, and PhD students working on theoretical foundations, algorithmic frameworks, hardware deployments, and emerging AI models where autonomous entities interact.
-
-## Broad Research Themes
-* **MARL:** Multi-Agent Reinforcement Learning, Human-Agent Teaming, communication protocols.
-* **Robotics & Swarms:** Multi-robot coordination, swarm systems, multi-agent pathfinding (MAPF).
-* **MAS for IoT, Tiny Devices & Edge AI:** Resource-constrained multi-agent execution, TinyML, dynamic sensor networks, decentralized edge computing.
-* **Game Theory & Mechanism Design:** Strategic decision-making, dynamic games, auction design, fair resource allocation.
-* **Agentic AI & LLM Frameworks:** Multi-agent LLM systems, autonomous workflows, tool-use orchestration.
+## Research Themes
+* **Multi-Agent Learning:** multi-agent reinforcement learning, learning theory, communication.
+* **Human-Agent Teaming:** humans and agents working together, human factors.
+* **Robotics & Swarms:** multi-robot coordination, human-robot interaction, multi-agent pathfinding.
+* **Agentic AI & LLMs:** multi-agent LLM systems, autonomous workflows, orchestration.
+* **Agent-Oriented Programming:** BDI agents, agent frameworks, the Web of Things.
+* **Game Theory & Control:** strategic decision-making, mechanism design, systems and control, optimisation.
+* **Verification & Safe Autonomy:** formal verification, safe decision-making, cyber-physical systems.
+* **IoT & Edge AI:** resource-constrained agents, federated learning, sensor networks.
 
 ## What We Do
-We aim for a mix of sessions that are interesting and sessions that are genuinely useful. See the [tentative plan](/schedule).
+Sessions every other Thursday during term: research talks, panels, tutorials, and practical sessions on things like research pitches, grant writing and rebuttals. We aim for a mix of sessions that spark ideas and sessions that help you build skills. [More on what we're aiming for](/schedule#what-were-aiming-for).
 
-* **Talks & Discussions:** Research talks, invited speakers, panels and reading groups across the many kinds of multi-agent work.
-* **Research Support & Feedback:** Pitch ideas, get feedback, and talk through what to do when a project needs to pivot.
-* **Upskilling:** Tutorials, plus practical sessions on grant writing, joint proposals, rebuttals and workshop papers.
-* **Collaboration & Funding:** Finding collaborators and funding calls, and putting together joint bids.
-* **Workshops & Event Signposting:** Internal workshops, and cross-promoting MAS-related seminars across campus.
-
-## 📌 Quick Links
-* 👤 [Meet our Members](/members)
-* 📅 [Meeting & Seminar Schedule](/schedule)
-* 💡 [Funding Calls & Joint Proposals](/funding)
-* ✍️ [Join MAS@B (sign-up form)](https://forms.cloud.microsoft/e/wggZN2L0xD)
-* 🐙 [MAS@B GitHub](https://github.com/mas-at-birmingham)
+## Get Involved
+* **Join:** fill in the [sign-up form](https://forms.cloud.microsoft/e/wggZN2L0xD) to be added to the [members page](/members).
+* **Give a talk:** tick the box on the form, or [email us](mailto:axa1943@student.bham.ac.uk).
+* **Funding & joint bids:** know of a funding call, or want to put a bid together? See [funding](/funding) or bring it to a session.
+* **Contribute to the site:** it's on [GitHub](https://github.com/mas-at-birmingham/mas-at-birmingham.github.io).

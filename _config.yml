@@ -1,8 +1,20 @@
 title: MAS@B
+author: Multi-Agent Systems @ Birmingham
 description: Multi-Agent Systems Interest Group @ University of Birmingham
-theme: minima # Options: jekyll-theme-minimal, minima
+email: axa1943@student.bham.ac.uk
+github_username: mas-at-birmingham
+url: https://mas-at-birmingham.github.io
+theme: minima
 
 header_pages:
   - members.md
   - schedule.md
-  - funding.md
+
+exclude:
+  - README.md
+  - Gemfile
+  - Gemfile.lock
+  - vendor/
+  - .jekyll-cache/
+  - .sass-cache/
+  - node_modules/
