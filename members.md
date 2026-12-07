@@ -20,6 +20,10 @@ Want to join? Fill in the [MAS@B sign-up form](https://forms.cloud.microsoft/e/w
 * **Contact:** [axa2233@student.bham.ac.uk](mailto:axa2233@student.bham.ac.uk), [asimabbasturi@gmail.com](mailto:asimabbasturi@gmail.com)
 * [LinkedIn](https://www.linkedin.com/in/asim-abbas-b2891ab8/), [Google Scholar](https://scholar.google.com/citations?user=gNtO-mYAAAAJ&hl=en)
 
+### Chenrui Li
+* **Focus Areas:** LLM Runtime Systems, Model Routing and SLO-Aware Scheduling for Agentic / Multi-Agent LLM Workloads
+* **Contact:** [cxl1273@student.bham.ac.uk](mailto:cxl1273@student.bham.ac.uk)
+
 ### Freya Wentzel
 {: .organiser}
 * **Focus Areas:** BDI Agents, JaCaMo Framework
