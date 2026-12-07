@@ -5,7 +5,9 @@ title: Multi-Agent Systems @ Birmingham
 
 **MAS@B** is an interest group for anyone at the University of Birmingham working with agents, whether they're RL learners, robot swarms, IoT devices or LLMs. We bring together PhD students, postdocs and faculty from across the School of Computer Science. You don't need a multi-agent background to join.
 
-**Next session:** Thursday 3 December 2026, 11:00: a [panel discussion](/sessions/2026-12-03-panel) with Abhirup Ghosh, Leonardo Stella and Sadegh Soudjani. [See the full schedule](/schedule).
+**Next session:** Thursday 28 January 2027, 11:00: a workshop (tentative, details to follow). [See the full schedule](/schedule).
+
+**Missed the panel on 3 December?** [Read the write-up](/sessions/2026-12-03-panel).
 
 ## Research Themes
 * **Multi-Agent Learning:** multi-agent reinforcement learning, learning theory, communication.

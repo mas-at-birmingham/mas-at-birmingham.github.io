@@ -9,7 +9,6 @@ Sessions are open to everyone, and no multi-agent background is needed. All sess
 
 | Date | Session | Speakers | Location |
 | :--- | :--- | :--- | :--- |
-| **Thu 3 Dec 2026** | [Panel discussion: multi-agent systems across the School](/sessions/2026-12-03-panel) | Abhirup Ghosh, Leonardo Stella, Sadegh Soudjani | TBC |
 | **Thu 28 Jan 2027** | Workshop _(tentative)_ | TBC | TBC |
 | **Thu 11 Feb 2027** | Internal talks _(tentative)_ | TBC | TBC |
 | **Thu 25 Feb 2027** | Grants & incubation _(tentative)_ | TBC | TBC |
@@ -46,7 +45,8 @@ Hands-on tutorials led by PhD students and researchers. Volunteers wanted for to
 
 Slides and write-ups are linked where available.
 
-| Date | Session | Speaker | Materials |
+| Date | Session | Speakers | Materials |
 | :--- | :--- | :--- | :--- |
+| **Thu 3 Dec 2026** | [Panel discussion: multi-agent systems across the School](/sessions/2026-12-03-panel) | Abhirup Ghosh, Leonardo Stella, Sadegh Soudjani | [Write-up](/sessions/2026-12-03-panel) |
 | **Thu 19 Nov 2026** | Multi-Agent Systems in the Web of Things: Belief–Desire–Intention (BDI) frameworks in building automations | Freya Wentzel | – |
 | **Thu 19 Nov 2026** | Simulating Submarine Crews as a Multi-Agent System in a Tactical Picture Compilation Task (LLM agents) | Prasad Kachare | – |
