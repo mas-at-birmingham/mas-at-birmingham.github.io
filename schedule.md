@@ -49,4 +49,4 @@ Slides and write-ups are linked where available.
 | :--- | :--- | :--- | :--- |
 | **Thu 3 Dec 2026** | [Panel discussion: multi-agent systems across the School](/sessions/2026-12-03-panel) | Abhirup Ghosh, Leonardo Stella, Sadegh Soudjani | [Write-up](/sessions/2026-12-03-panel) |
 | **Thu 19 Nov 2026** | Multi-Agent Systems in the Web of Things: Belief–Desire–Intention (BDI) frameworks in building automations | Freya Wentzel | – |
-| **Thu 19 Nov 2026** | Simulating Submarine Crews as a Multi-Agent System in a Tactical Picture Compilation Task (LLM agents) | Prasad Kachare | – |
+| **Thu 19 Nov 2026** | Simulating Submarine Crews as a Multi-Agent System in a Tactical Picture Compilation Task (LLM agents) | Prasad Kachare | [Slides](/assets/slides/2026-11-19-kachare.pdf) |
